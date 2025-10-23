@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Mini Lab 23-10-25 Mafer Palma 12151038 </title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #f4f8ff 0%, #e8f3ff 100%);
+      color: #000;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 60px 0;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .dark-blue {
+      color: #001f3f;
+    }
+
+    .light-blue {
+      color: #4dc1f9;
+    }
+
+    .hero-subtitle {
+      color: #6c757d;
+      font-size: 1.1rem;
+      margin-top: 15px;
+      max-width: 90%;
+    }
+
+    .btn-primary {
+      background-color: #4dc1f9;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #36a8dd;
+    }
+
+    .watch-demo-link {
+      color: #4dc1f9;
+      font-weight: 500;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+      display: flex;
+      align-items: center;
+    }
+
+    .watch-demo-link:hover {
+      color: #36a8dd;
+    }
+
+    .watch-demo-link i {
+      font-size: 1.6rem;
+      margin-right: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .watch-demo-link:hover i {
+      transform: translateX(4px);
+    }
+
+    .hero-img {
+      max-width: 100%;
+      height: auto;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+
+        <div class="col-lg-6 text-start">
+          <h1 class="hero-title">
+            <span class="dark-blue">Transform Your</span>
+            <span class="light-blue"> Digital Future</span>
+          </h1>
+          <p class="hero-subtitle">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam.
+          </p>
+          
+          <div class="hero-buttons mt-4 d-flex align-items-center gap-4">
+            <a href="#" class="btn btn-primary"> Start Journey </a>
+            <a href="#" class="watch-demo-link text-decoration-none">
+              <i class="bi bi-play-circle-fill"></i> Watch Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="col-5 text-center">
+          <img src="img/pexels-artempodrez-5716001.jpg" alt="hero image" class="img-fluid hero-img">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
